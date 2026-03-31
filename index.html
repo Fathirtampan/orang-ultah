@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Mutia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="glow glow-left" aria-hidden="true"></div>
+  <div class="glow glow-right" aria-hidden="true"></div>
+  <div class="star-layer" id="star-layer" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <section class="intro-screen" id="intro-screen">
+      <div class="intro-card" id="intro-card">
+        <p class="eyebrow">Special Page</p>
+        <h1>Untuk Mutia</h1>
+        <p class="intro-text">
+          Ada satu halaman kecil yang cuma dibuka untuk kamu hari ini.
+        </p>
+        <div class="mini-countdown" id="mini-countdown" aria-live="polite">
+          <p class="mini-countdown-label">menuju 1 april</p>
+          <p class="mini-countdown-time" id="mini-countdown-time">00 hari · 00 jam · 00 menit · 00 detik</p>
+        </div>
+        <button class="button button-primary" id="open-button" type="button">Buka</button>
+      </div>
+    </section>
+
+    <section class="cake-screen hidden" id="cake-screen">
+      <div class="cake-card">
+        <p class="eyebrow">Make A Wish</p>
+        <h2>Sebelum lanjut, tiup lilinnya dulu.</h2>
+        <p class="hero-text">
+          Klik api lilin di atas kue untuk memulai perayaannya.
+        </p>
+        <div class="mic-row">
+          <button class="button button-secondary" id="mic-button" type="button">Tiup Dengan Mic</button>
+          <span class="mic-status" id="mic-status">Mic belum aktif</span>
+        </div>
+
+        <div class="cake-stage">
+          <div class="cake-glow"></div>
+          <div class="cake">
+            <div class="cake-candle candle-center" data-candle role="button" tabindex="0" aria-label="Tiup lilin">
+              <span class="candle-flame"></span>
+              <span class="candle-smoke"></span>
+            </div>
+            <div class="cake-top-icing"></div>
+            <div class="cake-drips">
+              <span class="drip drip-one"></span>
+              <span class="drip drip-two"></span>
+              <span class="drip drip-three"></span>
+              <span class="drip drip-four"></span>
+            </div>
+            <div class="cake-sprinkles">
+              <span class="sprinkle sprinkle-one"></span>
+              <span class="sprinkle sprinkle-two"></span>
+              <span class="sprinkle sprinkle-three"></span>
+              <span class="sprinkle sprinkle-four"></span>
+              <span class="sprinkle sprinkle-five"></span>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-layer layer-one"></div>
+            <div class="cake-layer layer-two"></div>
+            <div class="cake-ribbon"></div>
+            <div class="cake-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="cake-moment-glow" id="cake-moment-glow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-sequence hidden" id="photo-sequence">
+      <div class="sequence-frame">
+        <article class="sequence-slide is-active" data-sequence-slide="0">
+          <img class="sequence-image" src="mutia-main.jpg" alt="Foto Mutia">
+          <div class="sequence-copy">
+            <p class="sequence-kicker">for mutia</p>
+            <p class="sequence-line">a little memory before the message opens</p>
+          </div>
+        </article>
+        <article class="sequence-slide" data-sequence-slide="1">
+          <img class="sequence-image" src="mutia-alt.jpg" alt="Foto kedua Mutia">
+          <div class="sequence-copy">
+            <p class="sequence-kicker">tonight</p>
+            <p class="sequence-line">just one more soft frame for your birthday</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="celebration-screen hidden" id="celebration-screen">
+      <div class="hero-card reveal" id="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Happy Birthday</p>
+          <div class="hero-heading">
+            <h2>Selamat ulang tahun, Mutia.</h2>
+            <p class="hero-side-note">A birthday page made to feel like a little keepsake.</p>
+          </div>
+          <p class="hero-text" id="main-message">
+            
+          </p>
+          <p class="closing-line" id="closing-line">for Mutia, with a little more light tonight.</p>
+          <div class="memory-portrait">
+            <button class="memory-frame" type="button" data-photo-open="main" aria-label="Lihat foto Mutia lebih besar">
+              <img class="memory-photo" src="mutia-main.jpg" alt="Foto Mutia">
+            </button>
+            <button class="memory-polaroid" type="button" data-photo-open="alt" aria-label="Lihat foto kedua Mutia lebih besar">
+              <img class="memory-photo-alt" src="mutia-alt.jpg" alt="Foto kedua Mutia">
+              <p class="memory-caption">a little soft memory for tonight</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="music-panel" id="music-panel">
+          <p class="panel-kicker">Now Playing</p>
+          <div class="artist-photo-shell">
+              <img
+              class="artist-photo"
+              src="taylor-1989.jpg"
+              alt="Taylor Swift"
+            >
+          </div>
+          <div class="track-orb" id="hero-badge">
+            <div class="badge-ring"></div>
+            <div class="badge-core" id="badge-core">M</div>
+          </div>
+          <div class="track-copy">
+            <p class="track-title">Begin Again</p>
+            <p class="track-artist">Taylor Swift</p>
+          </div>
+          <div class="track-actions">
+            <button class="button button-primary" id="music-toggle" type="button">Putar Lagu</button>
+            <span class="track-status" id="track-status">Siap diputar setelah ucapan terbuka</span>
+            <div class="track-progress" aria-hidden="true">
+              <span class="track-progress-fill" id="track-progress-fill"></span>
+            </div>
+          </div>
+          <div class="lyrics-panel">
+            <p class="panel-kicker">Lirik</p>
+            <div class="lyric-spotlight" id="lyric-spotlight" aria-hidden="true"></div>
+            <div class="lyrics-copy" id="lyrics-copy" aria-live="polite">
+              <p class="lyric-line" data-line="0">I've been spending the last eight months</p>
+              <p class="lyric-line" data-line="1">Thinking all love ever does</p>
+              <p class="lyric-line" data-line="2">Is break and burn, and end</p>
+              <p class="lyric-line" data-line="3">But on a Wednesday in a cafe</p>
+              <p class="lyric-line" data-line="4">I watched it begin again</p>
+              <p class="lyric-line" data-line="5">And we walked down the block, to my car</p>
+              <p class="lyric-line" data-line="6">And I almost brought him up</p>
+              <p class="lyric-line" data-line="7">But you start to talk about the movies</p>
+              <p class="lyric-line" data-line="8">That your family watches every single Christmas</p>
+              <p class="lyric-line" data-line="9">And I want to talk about that</p>
+              <p class="lyric-line" data-line="10">And for the first time</p>
+              <p class="lyric-line" data-line="11">What's past is past</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <div class="cinematic-overlay hidden" id="cinematic-overlay" aria-hidden="true">
+    <div class="cinematic-copy">
+      <p class="cinematic-kicker">Transition</p>
+      <p class="cinematic-line">Opening a small universe for Mutia</p>
+    </div>
+  </div>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <div class="soft-flash" id="soft-flash" aria-hidden="true"></div>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <div class="secret-note" id="secret-note" aria-live="polite">
+    <p class="secret-kicker">Only For Mutia</p>
+    <p class="secret-text">Semoga semua yang kamu tunggu datang pelan-pelan, tapi tepat di hati yang paling hangat.</p>
+  </div>
+  <div class="photo-lightbox hidden" id="photo-lightbox" aria-hidden="true">
+    <button class="photo-lightbox-close" id="photo-lightbox-close" type="button" aria-label="Tutup foto">Tutup</button>
+    <div class="photo-lightbox-dialog">
+      <img class="photo-lightbox-image" id="photo-lightbox-image" src="" alt="">
+    </div>
+  </div>
+  <audio id="birthday-audio" preload="auto" loop playsinline src="begin-again.mp4"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
